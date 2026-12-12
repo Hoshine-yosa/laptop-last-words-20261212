@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// A dying laptop spends its last percent on the tabs it raised.
+// Revised: flickering screen named, and the last request is forgiveness
+// for the one tab still playing a video nobody can locate.
 const lastWords =
-  "At 1%, tell my 47 tabs I loved them — especially the one still playing a video nobody can find.";
+  "At 1% and flickering, my last request: find which of my 47 tabs is playing that video, and tell it I forgive it.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", lastWords, "utf8");
